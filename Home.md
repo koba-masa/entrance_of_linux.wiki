@@ -5,4 +5,4 @@ Welcome to the entrance_of_linux wiki!
 1. Linuxに触れる
    1. [[事前準備]]
       1. [[VirtualBoxのインストール]]
-   1. [[CentOSのインストール]]
+   1. [[Web/APPサーバの構築]]
