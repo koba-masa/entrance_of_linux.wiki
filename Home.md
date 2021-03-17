@@ -1,7 +1,7 @@
 Welcome to the entrance_of_linux wiki!
 # アジェンダ
 1. [[はじめに]]
-1. [[LinuxとUnixの歴史]]
+1. [[UNIXとLinux]]
 1. Linuxに触れる
    1. [[事前準備]]
    1. [[VirtualBoxのインストール]]
