@@ -4,9 +4,6 @@
    - UNIXの父
       - ケン・トンプソン
       - デニス・リッチー
-
-![UNIXの父](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Ken_Thompson_and_Dennis_Ritchie--1973.jpg)
-
 - 1970年 OSに「**UNICS**」と命名
    - 後に「**UNIX**」と命名
 
