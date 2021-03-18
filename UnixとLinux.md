@@ -1,4 +1,4 @@
-# UNIXとLinux
+# UNIX
 ## UNIXのはじまり
 - 1969年 AT&Tのベル件共助にて開発開始
    - ![UNIXの父](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Ken_Thompson_and_Dennis_Ritchie--1973.jpg)
@@ -24,7 +24,7 @@
 - [MINIX(mini UNIX)](https://ja.wikipedia.org/wiki/MINIX)
 - etc
 
-## Linux
+# Linux
 - 1983年 [GNU](https://ja.wikipedia.org/wiki/GNU)というプロジェクトが「フリーソフトウェアのみによって完全なUNIX互換のソフトウェアシステムを作り上げること」を目的に立ち上がった
 - 1991年 リーナス・トーパルズにより、Linuxの開発が開始される
    - MINIX上で開発をされていたが、Linuxがある程度動作するようになった段階でLinux上で開発がおこなわれるようになった
@@ -42,5 +42,5 @@
    - CentOS
       - 今回使用するディストリビューション
 
-## 引用元
+# 引用元
 - Wikipedia
